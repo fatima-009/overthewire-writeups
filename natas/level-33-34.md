@@ -1,4 +1,4 @@
-# Natas 34: Final Notes
+# Natas 33-34: Final Notes
 
 **Overview**
 
